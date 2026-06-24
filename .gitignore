@@ -1,0 +1,40 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+
+# Vendored plugins & themes (install via WP-CLI, not git)
+/wp-content/plugins/
+/wp-content/themes/
+
+# Studio / SQLite database
+/wp-content/database/
+/wp-content/db.php
+/wp-content/mu-plugins/sqlite-database-integration/
+
+# WordPress uploads (media library)
+/wp-content/uploads/
+
+# Cache & generated files
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/backup-db/
+/wp-content/advanced-cache.php
+/wp-content/wp-cache-config.php
+
+# WordPress config with secrets
+/wp-config.php
+/wp-config-local.php
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Studio CLI
+/.studio/
