@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/tokens/colors.css">
+<link rel="stylesheet" href="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/tokens/typography.css">
+<link rel="stylesheet" href="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/tokens/base.css">
+<script src="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/_ds_bundle.js"></script>
+<style>
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; }
+  @keyframes vs-pulse-ring { 0%{transform:scale(.6);opacity:.7} 100%{transform:scale(1.9);opacity:0} }
+  @keyframes vs-float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+  @keyframes vs-dash { to{stroke-dashoffset:-32} }
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+</style>
+</helmet>
+<div style="font-family:var(--font-display); color:var(--color-text-primary); -webkit-font-smoothing:antialiased; background:radial-gradient(1100px 700px at 12% -8%, rgba(0,82,255,0.10), transparent 60%), radial-gradient(900px 600px at 100% 0%, rgba(5,177,105,0.06), transparent 55%) fixed, var(--color-bg); min-height:100vh; overflow-x:hidden;">
+
+  <!-- NAV -->
+  <nav style="position:sticky; top:0; z-index:50; backdrop-filter:blur(var(--blur-nav)); -webkit-backdrop-filter:blur(var(--blur-nav)); background:rgba(244,247,251,0.72); border-bottom:1px solid var(--color-border);">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:0 var(--container-pad); height:68px; display:flex; align-items:center; justify-content:space-between; gap:24px;">
+      <a href="VerthScale Home.dc.html" style="display:flex; align-items:center; gap:11px; text-decoration:none;">
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0052FF"></rect><path d="M9 10.5 L17 24 L25 10.5" stroke="#fff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="17" cy="13" r="2.1" fill="#fff"></circle></svg>
+        <span style="font-weight:700; font-size:18px; letter-spacing:-0.02em;">Verth<span style="color:var(--color-primary);">Scale</span></span>
+      </a>
+      <div style="display:flex; align-items:center; gap:4px;">
+        <a href="The Client Growth System.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px; font-weight:500; padding:9px 12px; border-radius:8px;" style-hover="background:var(--color-primary-ring); color:var(--color-primary);">Growth system</a>
+        <a href="Services.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px; font-weight:500; padding:9px 12px; border-radius:8px;" style-hover="background:var(--color-primary-ring); color:var(--color-primary);">Services</a>
+        <a href="Case Studies.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px; font-weight:500; padding:9px 12px; border-radius:8px;" style-hover="background:var(--color-primary-ring); color:var(--color-primary);">Case studies</a>
+        <a href="About.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px; font-weight:500; padding:9px 12px; border-radius:8px;" style-hover="background:var(--color-primary-ring); color:var(--color-primary);">About</a>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <a href="#book" style="text-decoration:none; color:var(--color-text-primary); font-size:14px; font-weight:600; padding:10px 16px; border-radius:var(--radius-md); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);" style-hover="border-color:var(--color-primary-border-strong); color:var(--color-primary);">Book strategy call</a>
+        <a href="#form" style="text-decoration:none; color:#fff; font-size:14px; font-weight:700; padding:10px 18px; border-radius:var(--radius-md); background:var(--color-primary); box-shadow:var(--elev-1);" style-hover="background:var(--color-primary-hover);">Get your blueprint</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO + FORM -->
+  <header style="max-width:var(--container-max); margin:0 auto; padding:64px 24px 0;">
+    <div style="display:grid; grid-template-columns:1.05fr 0.95fr; gap:48px; align-items:start;">
+      <div>
+        <div style="display:inline-flex; align-items:center; gap:8px; padding:7px 13px; border-radius:9999px; background:var(--color-success-tint); border:1px solid rgba(5,177,105,0.25);">
+          <span style="font-size:12px; font-weight:700; letter-spacing:0.04em; text-transform:uppercase; color:var(--color-success);">Free · No obligation</span>
+        </div>
+        <h1 style="margin:22px 0 0; font-size:50px; line-height:1.08; letter-spacing:-0.03em; font-weight:700; text-wrap:balance;">Your free Client<br>Growth Blueprint.</h1>
+        <p style="margin:20px 0 0; max-width:520px; font-size:19px; line-height:1.55; color:var(--color-secondary); text-wrap:pretty;">A personalized roadmap of exactly where your business is leaking leads — and the fastest, highest-leverage way to seal it. Built around your business, not a template.</p>
+        <div style="margin-top:28px; display:flex; flex-direction:column; gap:13px;">
+          <div style="display:flex; align-items:flex-start; gap:12px;"><span style="width:24px; height:24px; flex:none; border-radius:9999px; background:var(--color-success-tint); display:flex; align-items:center; justify-content:center; margin-top:1px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#05B169" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><div style="font-weight:600; font-size:16px;">Where leads leak today</div><div style="font-size:14px; color:var(--color-secondary);">A stage-by-stage map of your customer journey.</div></div></div>
+          <div style="display:flex; align-items:flex-start; gap:12px;"><span style="width:24px; height:24px; flex:none; border-radius:9999px; background:var(--color-success-tint); display:flex; align-items:center; justify-content:center; margin-top:1px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#05B169" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><div style="font-weight:600; font-size:16px;">Missed &amp; untapped opportunities</div><div style="font-size:14px; color:var(--color-secondary);">The revenue your current setup leaves on the table.</div></div></div>
+          <div style="display:flex; align-items:flex-start; gap:12px;"><span style="width:24px; height:24px; flex:none; border-radius:9999px; background:var(--color-success-tint); display:flex; align-items:center; justify-content:center; margin-top:1px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#05B169" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><div style="font-weight:600; font-size:16px;">Follow-up &amp; automation gaps</div><div style="font-size:14px; color:var(--color-secondary);">Exactly where speed and consistency break down.</div></div></div>
+          <div style="display:flex; align-items:flex-start; gap:12px;"><span style="width:24px; height:24px; flex:none; border-radius:9999px; background:var(--color-success-tint); display:flex; align-items:center; justify-content:center; margin-top:1px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#05B169" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><div style="font-weight:600; font-size:16px;">Your top 3 growth priorities</div><div style="font-size:14px; color:var(--color-secondary);">Ranked by impact, so you know what to fix first.</div></div></div>
+        </div>
+        <div style="margin-top:28px; display:flex; align-items:center; gap:14px; padding:16px 18px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);">
+          <span style="color:var(--color-warning); font-size:14px; letter-spacing:2px;">★★★★★</span>
+          <span style="font-size:14px; color:var(--color-secondary);">“The Blueprint alone showed us four leaks we had no idea were there.”</span>
+        </div>
+      </div>
+
+      <!-- FORM CARD -->
+      <div id="form" style="position:sticky; top:88px; padding:32px; border-radius:var(--radius-xl); background:var(--color-surface); backdrop-filter:blur(var(--blur-card)); -webkit-backdrop-filter:blur(var(--blur-card)); border:1px solid var(--color-primary-border-strong); box-shadow:var(--elev-3);">
+        <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+          <div>
+            <div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-primary);">Request your blueprint</div>
+            <h2 style="margin:8px 0 0; font-size:24px; font-weight:700; letter-spacing:-0.02em;">Takes 60 seconds.</h2>
+            <form onSubmit="{{ handleSubmit }}" style="margin-top:20px; display:flex; flex-direction:column; gap:14px;">
+              <div style="display:flex; flex-direction:column; gap:6px;"><label style="font-size:12px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:var(--color-secondary);">Your name</label><input required type="text" placeholder="Jane Owner" style="height:46px; padding:0 14px; border-radius:var(--radius-md); border:1px solid var(--color-border); background:var(--glass-input); font-family:var(--font-display); font-size:15px; color:var(--color-text-primary); outline:none;" style-focus="border-color:var(--color-primary); box-shadow:0 0 0 4px var(--color-primary-ring);"></div>
+              <div style="display:flex; flex-direction:column; gap:6px;"><label style="font-size:12px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:var(--color-secondary);">Work email</label><input required type="email" placeholder="jane@company.com" style="height:46px; padding:0 14px; border-radius:var(--radius-md); border:1px solid var(--color-border); background:var(--glass-input); font-family:var(--font-display); font-size:15px; color:var(--color-text-primary); outline:none;" style-focus="border-color:var(--color-primary); box-shadow:0 0 0 4px var(--color-primary-ring);"></div>
+              <div style="display:flex; flex-direction:column; gap:6px;"><label style="font-size:12px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:var(--color-secondary);">Business website</label><input type="text" placeholder="company.com" style="height:46px; padding:0 14px; border-radius:var(--radius-md); border:1px solid var(--color-border); background:var(--glass-input); font-family:var(--font-display); font-size:15px; color:var(--color-text-primary); outline:none;" style-focus="border-color:var(--color-primary); box-shadow:0 0 0 4px var(--color-primary-ring);"></div>
+              <div style="display:flex; flex-direction:column; gap:6px;"><label style="font-size:12px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:var(--color-secondary);">Biggest growth challenge</label><textarea rows="3" placeholder="e.g. leads go cold before we follow up" style="padding:12px 14px; border-radius:var(--radius-md); border:1px solid var(--color-border); background:var(--glass-input); font-family:var(--font-display); font-size:15px; color:var(--color-text-primary); outline:none; resize:vertical;" style-focus="border-color:var(--color-primary); box-shadow:0 0 0 4px var(--color-primary-ring);"></textarea></div>
+              <button type="submit" style="margin-top:4px; height:48px; border:none; border-radius:var(--radius-md); background:var(--color-primary); color:#fff; font-family:var(--font-display); font-weight:700; font-size:16px; cursor:pointer; box-shadow:var(--elev-1);" style-hover="background:var(--color-primary-hover);" style-active="transform:scale(0.98);">Send me my free Blueprint</button>
+              <div style="text-align:center; font-size:13px; color:var(--color-neutral);">No spam. A roadmap, not a sales pitch.</div>
+            </form>
+          </div>
+        </sc-if>
+        <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+          <div style="text-align:center; padding:24px 8px;">
+            <div style="width:64px; height:64px; margin:0 auto; border-radius:9999px; background:var(--color-success-tint); display:flex; align-items:center; justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#05B169" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h2 style="margin:18px 0 0; font-size:26px; font-weight:700; letter-spacing:-0.02em;">You're in. Check your inbox.</h2>
+            <p style="margin:12px 0 0; font-size:16px; line-height:1.55; color:var(--color-secondary);">We'll review your business and send your personalized Client Growth Blueprint within one business day.</p>
+            <a href="#book" style="display:inline-flex; align-items:center; justify-content:center; height:44px; margin-top:22px; padding:0 22px; border-radius:var(--radius-md); text-decoration:none; color:var(--color-text-primary); font-weight:700; font-size:15px; background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);" style-hover="border-color:var(--color-primary-border-strong);">Or book a call now →</a>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </header>
+
+  <!-- WHAT YOU'LL DISCOVER -->
+  <section style="max-width:var(--container-max); margin:96px auto 0; padding:0 24px;">
+    <div style="text-align:center; max-width:620px; margin:0 auto;">
+      <div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-primary);">What you'll discover</div>
+      <h2 style="margin:14px 0 0; font-size:36px; line-height:1.12; letter-spacing:-0.02em; font-weight:700;">We map all eight stages of your journey.</h2>
+      <p style="margin:14px 0 0; font-size:16px; line-height:1.55; color:var(--color-secondary);">The Blueprint follows the Client Growth System — so you see exactly which stage is costing you the most.</p>
+    </div>
+    <div style="margin-top:40px; display:grid; grid-template-columns:repeat(4,1fr); gap:14px;">
+      <div style="padding:22px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="font-family:var(--font-mono); font-weight:700; font-size:13px; color:var(--color-primary);">LEAK 01</div><div style="margin-top:8px; font-weight:700; font-size:16px;">Slow lead response</div><div style="margin-top:6px; font-size:14px; line-height:1.5; color:var(--color-secondary);">How long leads wait — and who they book with instead.</div></div>
+      <div style="padding:22px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="font-family:var(--font-mono); font-weight:700; font-size:13px; color:var(--color-primary);">LEAK 02</div><div style="margin-top:8px; font-weight:700; font-size:16px;">Inconsistent follow-up</div><div style="margin-top:6px; font-size:14px; line-height:1.5; color:var(--color-secondary);">Where touches stop before the lead is ready to buy.</div></div>
+      <div style="padding:22px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="font-family:var(--font-mono); font-weight:700; font-size:13px; color:var(--color-primary);">LEAK 03</div><div style="margin-top:8px; font-weight:700; font-size:16px;">Disconnected tools</div><div style="margin-top:6px; font-size:14px; line-height:1.5; color:var(--color-secondary);">Hand-offs where context and data quietly disappear.</div></div>
+      <div style="padding:22px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="font-family:var(--font-mono); font-weight:700; font-size:13px; color:var(--color-primary);">LEAK 04</div><div style="margin-top:8px; font-weight:700; font-size:16px;">No retention loop</div><div style="margin-top:6px; font-size:14px; line-height:1.5; color:var(--color-secondary);">Repeat revenue and referrals you never ask for.</div></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section style="max-width:var(--container-max); margin:96px auto 0; padding:0 24px;">
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:16px;">
+      <div style="padding:28px; border-radius:var(--radius-xl); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);">
+        <div style="width:44px; height:44px; border-radius:12px; background:var(--color-primary-ring); display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:700; color:var(--color-primary);">1</div>
+        <h3 style="margin:16px 0 0; font-size:19px; font-weight:700;">You share the basics</h3>
+        <p style="margin:8px 0 0; font-size:14.5px; line-height:1.55; color:var(--color-secondary);">A 60-second form — your business, your site, and the challenge you feel most.</p>
+      </div>
+      <div style="padding:28px; border-radius:var(--radius-xl); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);">
+        <div style="width:44px; height:44px; border-radius:12px; background:var(--color-primary-ring); display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:700; color:var(--color-primary);">2</div>
+        <h3 style="margin:16px 0 0; font-size:19px; font-weight:700;">We audit your journey</h3>
+        <p style="margin:8px 0 0; font-size:14.5px; line-height:1.55; color:var(--color-secondary);">We trace your funnel end to end and pinpoint where leads stall, drop, or go cold.</p>
+      </div>
+      <div style="padding:28px; border-radius:var(--radius-xl); background:linear-gradient(160deg, var(--color-primary-ring), var(--color-surface)); border:1px solid var(--color-primary-border-strong); box-shadow:var(--elev-2);">
+        <div style="width:44px; height:44px; border-radius:12px; background:var(--color-primary); display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:700; color:#fff;">3</div>
+        <h3 style="margin:16px 0 0; font-size:19px; font-weight:700;">You get your roadmap</h3>
+        <p style="margin:8px 0 0; font-size:14.5px; line-height:1.55; color:var(--color-secondary);">A clear, personalized plan with your top 3 priorities — yours to keep, no strings.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK A CALL -->
+  <section id="book" style="max-width:var(--container-max); margin:96px auto 0; padding:0 24px;">
+    <div style="border-radius:var(--radius-xl); overflow:hidden; background:var(--color-surface); backdrop-filter:blur(var(--blur-card)); border:1px solid var(--color-border); box-shadow:var(--elev-2); display:grid; grid-template-columns:1fr 1fr;">
+      <div style="padding:48px;">
+        <div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-primary);">Prefer to talk first?</div>
+        <h2 style="margin:14px 0 0; font-size:32px; line-height:1.14; letter-spacing:-0.02em; font-weight:700;">Book a free strategy call.</h2>
+        <p style="margin:14px 0 0; font-size:16px; line-height:1.55; color:var(--color-secondary);">A 30-minute, no-pressure conversation about your growth. We'll walk your journey live and point out the biggest leaks — whether or not you ever work with us.</p>
+        <div style="margin-top:24px; display:flex; flex-direction:column; gap:12px;">
+          <div style="display:flex; align-items:center; gap:11px; font-size:15px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 7v5l3 2" stroke="#0052FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="#0052FF" stroke-width="2"/></svg>30 minutes, on your schedule</div>
+          <div style="display:flex; align-items:center; gap:11px; font-size:15px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#0052FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>No pitch unless you ask for one</div>
+          <div style="display:flex; align-items:center; gap:11px; font-size:15px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="#0052FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Walk away with at least one fix</div>
+        </div>
+      </div>
+      <div style="padding:48px; background:linear-gradient(160deg, var(--color-primary-ring), transparent 70%); border-left:1px solid var(--color-border); display:flex; flex-direction:column; justify-content:center;">
+        <div style="padding:24px; border-radius:var(--radius-lg); background:var(--color-surface-solid); border:1px solid var(--color-border); box-shadow:var(--elev-1);">
+          <div style="display:flex; align-items:center; justify-content:space-between;"><span style="font-weight:700; font-size:15px;">Pick a time</span><span style="font-family:var(--font-mono); font-size:12px; font-weight:700; color:var(--color-primary);">JUN 2026</span></div>
+          <div style="margin-top:14px; display:grid; grid-template-columns:repeat(4,1fr); gap:8px;">
+            <span style="height:38px; border-radius:8px; background:var(--color-neutral-tint); display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:600; color:var(--color-neutral);">Mon</span>
+            <span style="height:38px; border-radius:8px; background:var(--color-primary); display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:700; color:#fff; box-shadow:var(--elev-1);">Tue</span>
+            <span style="height:38px; border-radius:8px; background:var(--color-neutral-tint); display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:600; color:var(--color-neutral);">Wed</span>
+            <span style="height:38px; border-radius:8px; background:var(--color-neutral-tint); display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:600; color:var(--color-neutral);">Thu</span>
+          </div>
+          <div style="margin-top:8px; display:grid; grid-template-columns:repeat(3,1fr); gap:8px;">
+            <span style="height:34px; border-radius:8px; border:1px solid var(--color-border); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:600; color:var(--color-secondary);">10:00</span>
+            <span style="height:34px; border-radius:8px; border:1px solid var(--color-primary-border-strong); background:var(--color-primary-ring); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; color:var(--color-primary);">11:30</span>
+            <span style="height:34px; border-radius:8px; border:1px solid var(--color-border); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:600; color:var(--color-secondary);">2:00</span>
+          </div>
+          <a href="#form" style="display:flex; align-items:center; justify-content:center; height:46px; margin-top:16px; border-radius:var(--radius-md); text-decoration:none; color:#fff; font-weight:700; font-size:15px; background:var(--color-primary); box-shadow:var(--elev-1);" style-hover="background:var(--color-primary-hover);">Confirm my strategy call</a>
+        </div>
+        <div style="margin-top:12px; text-align:center; font-size:13px; color:var(--color-neutral);">Calendar is illustrative — submit the form and we'll send real times.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="max-width:880px; margin:96px auto 0; padding:0 24px;">
+    <div style="text-align:center; margin-bottom:32px;"><h2 style="margin:0; font-size:32px; line-height:1.14; letter-spacing:-0.02em; font-weight:700;">Blueprint questions, answered.</h2></div>
+    <div style="display:flex; flex-direction:column; gap:12px;">
+      <details style="padding:20px 24px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><summary style="cursor:pointer; font-weight:700; font-size:16px; list-style:none;">Is it really free?</summary><p style="margin:12px 0 0; font-size:14.5px; line-height:1.6; color:var(--color-secondary);">Yes — a genuine audit of your customer journey with no obligation. Most owners find it valuable whether or not they ever work with us.</p></details>
+      <details style="padding:20px 24px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><summary style="cursor:pointer; font-weight:700; font-size:16px; list-style:none;">How fast will I get it?</summary><p style="margin:12px 0 0; font-size:14.5px; line-height:1.6; color:var(--color-secondary);">Within one business day of submitting the form. If anything needs clarifying, we'll reach out first.</p></details>
+      <details style="padding:20px 24px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><summary style="cursor:pointer; font-weight:700; font-size:16px; list-style:none;">Do I have to buy anything?</summary><p style="margin:12px 0 0; font-size:14.5px; line-height:1.6; color:var(--color-secondary);">No. The roadmap is yours to keep and act on however you like — with us, with your team, or on your own.</p></details>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="margin-top:96px; border-top:1px solid var(--color-border); background:rgba(255,255,255,0.4);">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:56px 24px;">
+      <div style="display:grid; grid-template-columns:1.4fr 1fr 1fr 1.2fr; gap:32px;">
+        <div>
+          <div style="display:flex; align-items:center; gap:11px;"><svg width="30" height="30" viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="#0052FF"></rect><path d="M9 10.5 L17 24 L25 10.5" stroke="#fff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="17" cy="13" r="2.1" fill="#fff"></circle></svg><span style="font-weight:700; font-size:16px; letter-spacing:-0.02em;">Verth<span style="color:var(--color-primary);">Scale</span></span></div>
+          <p style="margin:14px 0 0; font-size:14px; line-height:1.6; color:var(--color-secondary); max-width:260px;">Systems over hustle. Processes over memory. Predictable growth for businesses ready to scale.</p>
+        </div>
+        <div><div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-neutral);">Services</div><div style="margin-top:14px; display:flex; flex-direction:column; gap:10px;"><a href="Sales Funnels.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px;" style-hover="color:var(--color-primary);">Sales Funnels</a><a href="CRM & Follow-Up.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px;" style-hover="color:var(--color-primary);">CRM &amp; Follow-Up</a><a href="AI & Automation.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px;" style-hover="color:var(--color-primary);">AI &amp; Automation</a><a href="Websites.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px;" style-hover="color:var(--color-primary);">Websites</a></div></div>
+        <div><div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-neutral);">Company</div><div style="margin-top:14px; display:flex; flex-direction:column; gap:10px;"><a href="The Client Growth System.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px;" style-hover="color:var(--color-primary);">Growth System</a><a href="Case Studies.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px;" style-hover="color:var(--color-primary);">Case Studies</a><a href="About.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px;" style-hover="color:var(--color-primary);">About</a></div></div>
+        <div><div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-neutral);">Get started</div><p style="margin:14px 0 0; font-size:14px; color:var(--color-secondary);">Your free roadmap is one short form away.</p><a href="#form" style="display:inline-flex; align-items:center; justify-content:center; height:42px; margin-top:12px; padding:0 18px; border-radius:var(--radius-md); text-decoration:none; color:#fff; font-weight:700; font-size:14px; background:var(--color-primary); box-shadow:var(--elev-1);" style-hover="background:var(--color-primary-hover);">Get your blueprint</a></div>
+      </div>
+      <div style="margin-top:40px; padding-top:24px; border-top:1px solid var(--color-border); display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;"><div style="font-size:13px; color:var(--color-neutral);">© 2026 VerthScale. All rights reserved.</div><div style="font-size:13px; color:var(--color-neutral);">Predictable growth, systemized.</div></div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1200,&quot;height&quot;:900}}">
+class Component extends DCLogic {
+  state = { submitted: false };
+  renderVals() {
+    return {
+      submitted: this.state.submitted,
+      notSubmitted: !this.state.submitted,
+      handleSubmit: (e) => { e.preventDefault(); this.setState({ submitted: true }); window.scrollTo({ top: 0, behavior: 'smooth' }); },
+    };
+  }
+}
+</script>
+</body>
+</html>

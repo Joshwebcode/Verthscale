@@ -1,0 +1,49 @@
+/* Crypto Blue Glass — Color tokens */
+:root {
+  /* Brand / interactive */
+  --color-primary: #0052FF;          /* Coinbase Blue */
+  --color-primary-hover: #003ECB;
+  --color-secondary: #5B616E;        /* Cool Slate */
+  --color-neutral: #8A919E;
+
+  /* Surfaces & background */
+  --color-bg: #F4F7FB;
+  --color-surface: rgba(255, 255, 255, 0.72);   /* glass */
+  --color-surface-solid: #FFFFFF;
+
+  /* Text */
+  --color-text-primary: #050F1A;     /* Near Black */
+  --color-text-secondary: #5B616E;
+
+  /* Lines */
+  --color-border: rgba(209, 213, 219, 0.65);
+
+  /* Semantic */
+  --color-success: #05B169;
+  --color-warning: #F0AD4E;
+  --color-error: #DF2935;
+
+  /* Semantic tints (chips, rings, fills) */
+  --color-success-tint: rgba(5, 177, 105, 0.12);
+  --color-error-tint: rgba(223, 41, 53, 0.12);
+  --color-neutral-tint: rgba(138, 145, 158, 0.12);
+  --color-primary-ring: rgba(0, 82, 255, 0.10);
+  --color-primary-border-strong: rgba(0, 82, 255, 0.55);
+
+  /* Glass internals */
+  --glass-surface-hover: rgba(255, 255, 255, 0.86);
+  --glass-input: rgba(255, 255, 255, 0.70);
+  --glass-row-hover: rgba(255, 255, 255, 0.65);
+  --glass-highlight: rgba(255, 255, 255, 0.55);
+
+  /* Semantic aliases */
+  --bg-page: var(--color-bg);
+  --surface-card: var(--color-surface);
+  --surface-table: var(--color-surface-solid);
+  --text-heading: var(--color-text-primary);
+  --text-body: var(--color-text-primary);
+  --text-muted: var(--color-text-secondary);
+  --text-tertiary: var(--color-neutral);
+  --border-glass: var(--color-border);
+  --accent: var(--color-primary);
+}

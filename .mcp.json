@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "novamira-localhost": {
+      "command": "C:\\Program Files\\nodejs\\npx.cmd",
+      "args": ["-y", "@automattic/mcp-wordpress-remote@latest"],
+      "env": {
+        "WP_API_URL": "http://localhost:8881/wp-json/mcp/novamira",
+        "WP_API_USERNAME": "admin",
+        "WP_API_PASSWORD": "Czex5Ktiteb5dUaaUUAFS3kf"
+      }
+    }
+  }
+}

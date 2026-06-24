@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/tokens/colors.css">
+<link rel="stylesheet" href="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/tokens/typography.css">
+<link rel="stylesheet" href="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/tokens/base.css">
+<script src="_ds/crypto-blue-glass-design-system-02fe9d12-8ce0-4f1b-b145-f18d5fd8a974/_ds_bundle.js"></script>
+<script src="./image-slot.js"></script>
+<style>
+  * { box-sizing:border-box; } html { scroll-behavior:smooth; } body { margin:0; }
+  @keyframes vs-float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+</style>
+</helmet>
+<div style="font-family:var(--font-display); color:var(--color-text-primary); -webkit-font-smoothing:antialiased; background:radial-gradient(1100px 700px at 12% -8%, rgba(0,82,255,0.10), transparent 60%), radial-gradient(900px 600px at 100% 0%, rgba(5,177,105,0.06), transparent 55%) fixed, var(--color-bg); min-height:100vh; overflow-x:hidden;">
+
+  <!-- NAV -->
+  <nav style="position:sticky; top:0; z-index:50; backdrop-filter:blur(var(--blur-nav)); -webkit-backdrop-filter:blur(var(--blur-nav)); background:rgba(244,247,251,0.72); border-bottom:1px solid var(--color-border);">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:0 var(--container-pad); height:68px; display:flex; align-items:center; justify-content:space-between; gap:24px;">
+      <a href="VerthScale Home.dc.html" style="display:flex; align-items:center; gap:11px; text-decoration:none;">
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="#0052FF"></rect><path d="M9 10.5 L17 24 L25 10.5" stroke="#fff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="17" cy="13" r="2.1" fill="#fff"></circle></svg>
+        <span style="font-weight:700; font-size:18px; letter-spacing:-0.02em;">Verth<span style="color:var(--color-primary);">Scale</span></span>
+      </a>
+      <div style="display:flex; align-items:center; gap:4px;">
+        <a href="The Client Growth System.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px; font-weight:500; padding:9px 12px; border-radius:8px;" style-hover="background:var(--color-primary-ring); color:var(--color-primary);">Growth system</a>
+        <a href="Services.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px; font-weight:500; padding:9px 12px; border-radius:8px;" style-hover="background:var(--color-primary-ring); color:var(--color-primary);">Services</a>
+        <a href="Case Studies.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px; font-weight:500; padding:9px 12px; border-radius:8px;" style-hover="background:var(--color-primary-ring); color:var(--color-primary);">Case studies</a>
+        <a href="About.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px; font-weight:500; padding:9px 12px; border-radius:8px;" style-hover="background:var(--color-primary-ring); color:var(--color-primary);">About</a>
+        <a href="Founder.dc.html" style="text-decoration:none; color:var(--color-primary); font-size:14px; font-weight:600; padding:9px 12px; border-radius:8px; background:var(--color-primary-ring);">Founder</a>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <a href="Client Growth Blueprint.dc.html#book" style="text-decoration:none; color:var(--color-text-primary); font-size:14px; font-weight:600; padding:10px 16px; border-radius:var(--radius-md); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);" style-hover="border-color:var(--color-primary-border-strong); color:var(--color-primary);">Book strategy call</a>
+        <a href="Client Growth Blueprint.dc.html" style="text-decoration:none; color:#fff; font-size:14px; font-weight:700; padding:10px 18px; border-radius:var(--radius-md); background:var(--color-primary); box-shadow:var(--elev-1);" style-hover="background:var(--color-primary-hover);">Get your blueprint</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header style="max-width:var(--container-max); margin:0 auto; padding:64px 24px 0;">
+    <div style="display:grid; grid-template-columns:1.05fr 0.95fr; gap:48px; align-items:center;">
+      <div>
+        <div style="display:inline-flex; align-items:center; gap:8px; padding:7px 13px; border-radius:9999px; background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);">
+          <span style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-primary);">Founder, VerthScale</span>
+        </div>
+        <h1 style="margin:22px 0 0; font-size:52px; line-height:1.06; letter-spacing:-0.03em; font-weight:700; text-wrap:balance;">Hi, I'm <span style="color:var(--color-primary);">Joshua Shaibu.</span></h1>
+        <p style="margin:20px 0 0; max-width:520px; font-size:19px; line-height:1.55; color:var(--color-secondary); text-wrap:pretty;">I help service businesses generate more leads, improve follow-up, and scale — through sales funnels, AI agents, CRM systems, and automation. Not as separate tools, but as one connected system.</p>
+        <div style="margin-top:28px; display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="Client Growth Blueprint.dc.html#book" style="text-decoration:none; color:#fff; font-size:15px; font-weight:700; padding:14px 22px; border-radius:var(--radius-md); background:var(--color-primary); box-shadow:var(--elev-1);" style-hover="background:var(--color-primary-hover);">Book a strategy call</a>
+          <a href="Client Growth Blueprint.dc.html" style="text-decoration:none; color:var(--color-text-primary); font-size:15px; font-weight:700; padding:14px 20px; border-radius:var(--radius-md); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);" style-hover="border-color:var(--color-primary-border-strong);">Get your free Blueprint</a>
+        </div>
+      </div>
+      <div style="position:relative;">
+        <img src="uploads/Joshua S profile.png" alt="Joshua Shaibu, Founder of VerthScale" style="display:block; width:100%; height:440px; object-fit:cover; object-position:center top; border-radius:20px; border:1px solid var(--color-border); box-shadow:var(--elev-3);">
+        <div style="position:absolute; left:-14px; bottom:24px; padding:14px 18px; border-radius:var(--radius-lg); background:var(--color-surface); backdrop-filter:blur(var(--blur-card)); border:1px solid var(--color-border); box-shadow:var(--elev-2); animation:vs-float 4s ease-in-out infinite;">
+          <div style="font-family:var(--font-mono); font-weight:700; font-size:22px; color:var(--color-primary);">10+ yrs</div>
+          <div style="font-size:12px; color:var(--color-neutral);">building growth systems</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MY STORY -->
+  <section style="max-width:880px; margin:88px auto 0; padding:0 24px;">
+    <div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-primary);">My story</div>
+    <h2 style="margin:14px 0 0; font-size:34px; line-height:1.14; letter-spacing:-0.02em; font-weight:700;">I kept seeing the same problem — so I built a way to fix it.</h2>
+    <div style="margin-top:22px; display:flex; flex-direction:column; gap:18px; font-size:17px; line-height:1.65; color:var(--color-secondary);">
+      <p style="margin:0;">I didn't start out wanting to build funnels or automations. I started out helping businesses with their websites. But the same thing kept happening: a business would get a beautiful new site, traffic would come in — and almost nothing would change. The leads were there. The sales weren't.</p>
+      <p style="margin:0;">The more businesses I worked with, the clearer the pattern became. It was never really about the website, or the ads, or the tool they'd just bought. Leads were slipping through the cracks <span style="color:var(--color-text-primary); font-weight:600;">between</span> the tools — lost to slow follow-up, broken hand-offs, and processes that lived in someone's head.</p>
+      <p style="margin:0;">That realization changed how I work. I stopped thinking like a website designer and started thinking about the whole customer journey — every step from first click to repeat customer. <span style="color:var(--color-text-primary); font-weight:600;">Most businesses don't struggle because they lack tools. They struggle because their tools, processes, and customer journey don't work together.</span> VerthScale exists to fix exactly that.</p>
+    </div>
+  </section>
+
+  <!-- WHAT I BELIEVE -->
+  <section style="max-width:var(--container-max); margin:88px auto 0; padding:0 24px;">
+    <div style="max-width:640px;"><div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-primary);">What I believe</div><h2 style="margin:14px 0 0; font-size:36px; line-height:1.12; letter-spacing:-0.02em; font-weight:700;">A few things I'm convinced of.</h2></div>
+    <div style="margin-top:40px; display:grid; grid-template-columns:repeat(3,1fr); gap:16px;">
+      <div style="padding:28px; border-radius:var(--radius-xl); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="font-family:var(--font-mono); font-weight:700; font-size:13px; color:var(--color-primary);">01</div><h3 style="margin:10px 0 0; font-size:19px; font-weight:700; letter-spacing:-0.01em;">A website alone is not enough.</h3><p style="margin:8px 0 0; font-size:14.5px; line-height:1.55; color:var(--color-secondary);">A site can look amazing and still fail to generate business. It's one part of a system, not the system itself.</p></div>
+      <div style="padding:28px; border-radius:var(--radius-xl); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="font-family:var(--font-mono); font-weight:700; font-size:13px; color:var(--color-primary);">02</div><h3 style="margin:10px 0 0; font-size:19px; font-weight:700; letter-spacing:-0.01em;">It's not a lead problem.</h3><p style="margin:8px 0 0; font-size:14.5px; line-height:1.55; color:var(--color-secondary);">Most businesses don't lack leads. They lack consistent follow-up — and that's where the revenue leaks.</p></div>
+      <div style="padding:28px; border-radius:var(--radius-xl); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="font-family:var(--font-mono); font-weight:700; font-size:13px; color:var(--color-primary);">03</div><h3 style="margin:10px 0 0; font-size:19px; font-weight:700; letter-spacing:-0.01em;">Every business has a funnel.</h3><p style="margin:8px 0 0; font-size:14.5px; line-height:1.55; color:var(--color-secondary);">Whether you designed it or not, there's a path your customers take. Some funnels are just quietly broken.</p></div>
+      <div style="padding:28px; border-radius:var(--radius-xl); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="font-family:var(--font-mono); font-weight:700; font-size:13px; color:var(--color-primary);">04</div><h3 style="margin:10px 0 0; font-size:19px; font-weight:700; letter-spacing:-0.01em;">Growth comes from fixing bottlenecks.</h3><p style="margin:8px 0 0; font-size:14.5px; line-height:1.55; color:var(--color-secondary);">Not from adding more software. Find the one stage costing you the most, and fix that first.</p></div>
+      <div style="padding:28px; border-radius:var(--radius-xl); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="font-family:var(--font-mono); font-weight:700; font-size:13px; color:var(--color-primary);">05</div><h3 style="margin:10px 0 0; font-size:19px; font-weight:700; letter-spacing:-0.01em;">Systems create consistency.</h3><p style="margin:8px 0 0; font-size:14.5px; line-height:1.55; color:var(--color-secondary);">And consistency creates growth. Predictable results come from a process, not from heroics.</p></div>
+      <div style="padding:28px; border-radius:var(--radius-xl); background:linear-gradient(160deg, var(--color-primary-ring), var(--color-surface)); border:1px solid var(--color-primary-border-strong); box-shadow:var(--elev-1);"><div style="font-family:var(--font-mono); font-weight:700; font-size:13px; color:var(--color-primary);">06</div><h3 style="margin:10px 0 0; font-size:19px; font-weight:700; letter-spacing:-0.01em;">AI should remove busywork.</h3><p style="margin:8px 0 0; font-size:14.5px; line-height:1.55; color:var(--color-secondary);">Not replace human relationships. Automate the repetitive work so people can do the work only people can.</p></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section style="max-width:var(--container-max); margin:88px auto 0; padding:0 24px;">
+    <div style="padding:44px 48px; border-radius:var(--radius-xl); background:var(--color-surface); backdrop-filter:blur(var(--blur-card)); border:1px solid var(--color-border); box-shadow:var(--elev-2);">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center;">
+        <div>
+          <div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-primary);">Experience &amp; expertise</div>
+          <h2 style="margin:14px 0 0; font-size:30px; line-height:1.18; letter-spacing:-0.02em; font-weight:700;">A decade of making businesses run better.</h2>
+          <p style="margin:14px 0 0; font-size:16px; line-height:1.55; color:var(--color-secondary);">Across funnels, websites, CRM systems, membership platforms, AI agents, and automation — but what I actually care about is the outcome: more leads, less manual work, better customer experiences, and systems that scale.</p>
+          <div style="margin-top:22px; display:flex; gap:8px; flex-wrap:wrap;">
+            <span style="padding:8px 14px; border-radius:9999px; font-size:13px; font-weight:600; background:var(--color-primary-ring); color:var(--color-primary); border:1px solid var(--color-primary-border-strong);">Funnels</span>
+            <span style="padding:8px 14px; border-radius:9999px; font-size:13px; font-weight:600; background:var(--color-primary-ring); color:var(--color-primary); border:1px solid var(--color-primary-border-strong);">Websites</span>
+            <span style="padding:8px 14px; border-radius:9999px; font-size:13px; font-weight:600; background:var(--color-primary-ring); color:var(--color-primary); border:1px solid var(--color-primary-border-strong);">CRM systems</span>
+            <span style="padding:8px 14px; border-radius:9999px; font-size:13px; font-weight:600; background:var(--color-primary-ring); color:var(--color-primary); border:1px solid var(--color-primary-border-strong);">Memberships</span>
+            <span style="padding:8px 14px; border-radius:9999px; font-size:13px; font-weight:600; background:var(--color-primary-ring); color:var(--color-primary); border:1px solid var(--color-primary-border-strong);">AI agents</span>
+            <span style="padding:8px 14px; border-radius:9999px; font-size:13px; font-weight:600; background:var(--color-primary-ring); color:var(--color-primary); border:1px solid var(--color-primary-border-strong);">Automation</span>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+          <div style="padding:24px; border-radius:var(--radius-lg); background:var(--color-surface-solid); border:1px solid var(--color-border); box-shadow:var(--elev-1); text-align:center;"><div style="font-family:var(--font-mono); font-weight:700; font-size:30px; color:var(--color-primary);">10+</div><div style="margin-top:4px; font-size:13px; color:var(--color-neutral);">Years Experience</div></div>
+          <div style="padding:24px; border-radius:var(--radius-lg); background:var(--color-surface-solid); border:1px solid var(--color-border); box-shadow:var(--elev-1); text-align:center;"><div style="font-family:var(--font-mono); font-weight:700; font-size:30px; color:var(--color-success);">100+</div><div style="margin-top:4px; font-size:13px; color:var(--color-neutral);">Businesses Supported</div></div>
+          <div style="padding:24px; border-radius:var(--radius-lg); background:var(--color-surface-solid); border:1px solid var(--color-border); box-shadow:var(--elev-1); text-align:center;"><div style="font-weight:700; font-size:24px; letter-spacing:-0.01em;">Funnels</div><div style="margin-top:4px; font-size:13px; color:var(--color-neutral);">Websites • CRM • AI • Automation</div></div>
+          <div style="padding:24px; border-radius:var(--radius-lg); background:var(--color-surface-solid); border:1px solid var(--color-border); box-shadow:var(--elev-1); text-align:center;"><div style="font-family:var(--font-mono); font-weight:700; font-size:30px; color:var(--color-success);">1 Goal</div><div style="margin-top:4px; font-size:13px; color:var(--color-neutral);">Help Businesses Scale</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW I WORK -->
+  <section style="max-width:var(--container-max); margin:88px auto 0; padding:0 24px;">
+    <div style="text-align:center; max-width:620px; margin:0 auto;"><div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-primary);">How I work</div><h2 style="margin:14px 0 0; font-size:36px; line-height:1.12; letter-spacing:-0.02em; font-weight:700;">Strategy before tools. Always.</h2></div>
+    <div style="margin-top:44px; display:grid; grid-template-columns:repeat(5,1fr); gap:14px;">
+      <div style="padding:24px 20px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="width:38px; height:38px; border-radius:10px; background:var(--color-primary-ring); display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:700; color:var(--color-primary);">1</div><h3 style="margin:14px 0 0; font-size:16px; font-weight:700;">Understand the business</h3><p style="margin:6px 0 0; font-size:13.5px; line-height:1.5; color:var(--color-secondary);">Goals, offers, and how you actually win customers today.</p></div>
+      <div style="padding:24px 20px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="width:38px; height:38px; border-radius:10px; background:var(--color-primary-ring); display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:700; color:var(--color-primary);">2</div><h3 style="margin:14px 0 0; font-size:16px; font-weight:700;">Identify bottlenecks</h3><p style="margin:6px 0 0; font-size:13.5px; line-height:1.5; color:var(--color-secondary);">Find the stages quietly costing you the most.</p></div>
+      <div style="padding:24px 20px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="width:38px; height:38px; border-radius:10px; background:var(--color-primary-ring); display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:700; color:var(--color-primary);">3</div><h3 style="margin:14px 0 0; font-size:16px; font-weight:700;">Map the journey</h3><p style="margin:6px 0 0; font-size:13.5px; line-height:1.5; color:var(--color-secondary);">Lay out the full path from first click to repeat customer.</p></div>
+      <div style="padding:24px 20px; border-radius:var(--radius-lg); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);"><div style="width:38px; height:38px; border-radius:10px; background:var(--color-primary-ring); display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:700; color:var(--color-primary);">4</div><h3 style="margin:14px 0 0; font-size:16px; font-weight:700;">Design the system</h3><p style="margin:6px 0 0; font-size:13.5px; line-height:1.5; color:var(--color-secondary);">Choose the right tools to fit the journey — not the reverse.</p></div>
+      <div style="padding:24px 20px; border-radius:var(--radius-lg); background:linear-gradient(160deg, var(--color-primary-ring), var(--color-surface)); border:1px solid var(--color-primary-border-strong); box-shadow:var(--elev-1);"><div style="width:38px; height:38px; border-radius:10px; background:var(--color-primary); display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:700; color:#fff;">5</div><h3 style="margin:14px 0 0; font-size:16px; font-weight:700;">Implement &amp; optimize</h3><p style="margin:6px 0 0; font-size:13.5px; line-height:1.5; color:var(--color-secondary);">Build it, measure it, and keep tuning what converts.</p></div>
+    </div>
+  </section>
+
+  <!-- WHO I WORK WITH + BEYOND BUSINESS -->
+  <section style="max-width:var(--container-max); margin:88px auto 0; padding:0 24px;">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+      <div style="padding:36px; border-radius:var(--radius-xl); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);">
+        <div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-primary);">Who I work with</div>
+        <h2 style="margin:12px 0 0; font-size:24px; line-height:1.2; letter-spacing:-0.02em; font-weight:700;">Owners who want to grow through better systems.</h2>
+        <div style="margin-top:18px; display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; align-items:center; gap:11px; font-size:15px;"><span style="width:7px; height:7px; border-radius:9999px; background:var(--color-primary);"></span>Coaches &amp; consultants</div>
+          <div style="display:flex; align-items:center; gap:11px; font-size:15px;"><span style="width:7px; height:7px; border-radius:9999px; background:var(--color-primary);"></span>Agencies</div>
+          <div style="display:flex; align-items:center; gap:11px; font-size:15px;"><span style="width:7px; height:7px; border-radius:9999px; background:var(--color-primary);"></span>Service businesses</div>
+          <div style="display:flex; align-items:center; gap:11px; font-size:15px;"><span style="width:7px; height:7px; border-radius:9999px; background:var(--color-primary);"></span>Online educators</div>
+          <div style="display:flex; align-items:center; gap:11px; font-size:15px;"><span style="width:7px; height:7px; border-radius:9999px; background:var(--color-primary);"></span>Professional service providers</div>
+        </div>
+      </div>
+      <div style="padding:36px; border-radius:var(--radius-xl); background:var(--color-surface); border:1px solid var(--color-border); box-shadow:var(--elev-1);">
+        <div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-primary);">Beyond business</div>
+        <h2 style="margin:12px 0 0; font-size:24px; line-height:1.2; letter-spacing:-0.02em; font-weight:700;">I'm an owner too.</h2>
+        <p style="margin:14px 0 0; font-size:15px; line-height:1.6; color:var(--color-secondary);">At heart I'm an entrepreneur, a problem solver, a systems thinker, and a continuous learner. I run a business myself — so I know the weight of slow weeks, the temptation to chase the next shiny tool, and how much calmer it feels when the system just works.</p>
+        <p style="margin:12px 0 0; font-size:15px; line-height:1.6; color:var(--color-secondary);">That's the perspective I bring: not a vendor selling software, but someone who's felt the same problems and built a way through them.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY VERTHSCALE EXISTS -->
+  <section style="max-width:880px; margin:88px auto 0; padding:0 24px;">
+    <div style="padding:48px; border-radius:var(--radius-xl); background:var(--color-surface); backdrop-filter:blur(var(--blur-card)); border:1px solid var(--color-border); box-shadow:var(--elev-2); text-align:center;">
+      <div style="font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--color-primary);">Why VerthScale exists</div>
+      <p style="margin:18px 0 0; font-size:24px; line-height:1.5; font-weight:500; letter-spacing:-0.01em; text-wrap:pretty;">VerthScale was created to help businesses move beyond disconnected tools, missed opportunities, and manual work — to <span style="color:var(--color-primary);">generate more leads, improve conversions, create better customer experiences, and scale through systems.</span></p>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section style="max-width:var(--container-max); margin:88px auto 0; padding:0 24px;">
+    <div style="position:relative; overflow:hidden; border-radius:var(--radius-xl); padding:64px 48px; text-align:center; background:linear-gradient(150deg, #0052FF, #003ECB); box-shadow:0 18px 48px rgba(0,82,255,0.25);">
+      <div style="position:absolute; inset:0; background:radial-gradient(600px 300px at 80% -10%, rgba(255,255,255,0.18), transparent 60%);"></div>
+      <h2 style="position:relative; margin:0; font-size:38px; line-height:1.12; letter-spacing:-0.02em; font-weight:700; color:#fff; text-wrap:balance;">Ready to build a more predictable growth system?</h2>
+      <p style="position:relative; margin:16px auto 0; max-width:500px; font-size:18px; line-height:1.55; color:rgba(255,255,255,0.85);">Let's find your leaks together — start free, no pressure.</p>
+      <div style="position:relative; margin-top:30px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+        <a href="Client Growth Blueprint.dc.html#book" style="text-decoration:none; color:var(--color-primary); font-size:16px; font-weight:700; padding:15px 26px; border-radius:var(--radius-md); background:#fff; box-shadow:0 8px 24px rgba(5,15,26,0.18);" style-hover="background:#F4F7FB;">Book a strategy call</a>
+        <a href="Client Growth Blueprint.dc.html" style="text-decoration:none; color:#fff; font-size:16px; font-weight:700; padding:15px 26px; border-radius:var(--radius-md); background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.35);" style-hover="background:rgba(255,255,255,0.2);">Get your free Blueprint</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="margin-top:88px; border-top:1px solid var(--color-border); background:rgba(255,255,255,0.4);">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:48px 24px; display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;">
+      <div style="display:flex; align-items:center; gap:11px;"><svg width="30" height="30" viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="#0052FF"></rect><path d="M9 10.5 L17 24 L25 10.5" stroke="#fff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none"></path><circle cx="17" cy="13" r="2.1" fill="#fff"></circle></svg><span style="font-weight:700; font-size:16px; letter-spacing:-0.02em;">Verth<span style="color:var(--color-primary);">Scale</span></span></div>
+      <div style="display:flex; gap:22px; flex-wrap:wrap;"><a href="The Client Growth System.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px;" style-hover="color:var(--color-primary);">Growth System</a><a href="Services.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px;" style-hover="color:var(--color-primary);">Services</a><a href="About.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px;" style-hover="color:var(--color-primary);">About</a><a href="Client Growth Blueprint.dc.html" style="text-decoration:none; color:var(--color-secondary); font-size:14px;" style-hover="color:var(--color-primary);">Get blueprint</a></div>
+      <div style="font-size:13px; color:var(--color-neutral);">© 2026 VerthScale.</div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1200,&quot;height&quot;:900}}"></script>
+</body>
+</html>

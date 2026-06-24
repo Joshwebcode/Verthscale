@@ -1,0 +1,44 @@
+/* Crypto Blue Glass — base element styles */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  font-weight: var(--fw-regular);
+  color: var(--text-body);
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(1100px 700px at 12% -8%, rgba(0, 82, 255, 0.10), transparent 60%),
+    radial-gradient(900px 600px at 100% 0%, rgba(5, 177, 105, 0.06), transparent 55%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-display);
+  line-height: var(--lh-h1);
+  color: var(--text-heading);
+  margin: 0;
+}
+
+/* Tabular numerals for all monospaced financial data */
+.mono, code, kbd {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* Glass surface utility */
+.cbg-glass {
+  background: var(--surface-card);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(var(--blur-card));
+  -webkit-backdrop-filter: blur(var(--blur-card));
+  box-shadow: var(--elev-1);
+}
